@@ -102,4 +102,6 @@ void loop() {
     esp_now_send(broadcastAddress, (uint8_t *) &myData, sizeof(myData));
     lastTime = millis();
   }
+  
+  delay(100); // CRITICAL: Prevent overheating!
 }
