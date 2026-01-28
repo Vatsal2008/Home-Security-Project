@@ -1,4 +1,4 @@
-/* SOIL MOISTURE SENSOR - Channel 3
+/* SOIL MOISTURE SENSOR - Channel 1
  * ESP8266 NodeMCU
  * Capacitive Soil Sensor on A0
  */
@@ -56,11 +56,11 @@ void setup() {
   WiFi.disconnect();
   
   // ESP8266 channel setting (MUST be after WiFi.mode)
-  wifi_set_channel(3);
+  wifi_set_channel(1);
   
   Serial.print("📍 MAC: ");
   Serial.println(WiFi.macAddress());
-  Serial.println("📡 Channel: 3");
+  Serial.println("📡 Channel: 1");
   Serial.print("📤 Master: ");
   for(int i=0; i<6; i++) {
     Serial.printf("%02X", broadcastAddress[i]);
